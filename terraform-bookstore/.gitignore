@@ -1,0 +1,13 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+*.pem
+*.key
+.env
+.env.*
+.ssh/
+crash.log
+crash.*.log
